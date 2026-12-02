@@ -1,0 +1,22 @@
+# 로컬 실험 전용 DB. 접속 정보는 실험용 값이다.
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: readspike-mysql
+    environment:
+      MYSQL_DATABASE: readspike
+      MYSQL_USER: readspike
+      MYSQL_PASSWORD: readspike
+      MYSQL_ROOT_PASSWORD: readspike-root
+      TZ: Asia/Seoul
+    ports:
+      - "3307:3306"
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_0900_ai_ci
+      - --max-connections=500
+    volumes:
+      - readspike-mysql:/var/lib/mysql
+
+volumes:
+  readspike-mysql:

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: webtoon-release-read-spike
+  datasource:
+    url: jdbc:mysql://localhost:3307/readspike?serverTimezone=Asia/Seoul&rewriteBatchedStatements=true
+    username: readspike
+    password: readspike
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
