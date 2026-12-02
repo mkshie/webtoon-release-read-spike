@@ -1,0 +1,9 @@
+spring:
+  main:
+    web-application-type: none
+
+seed:
+  webtoons: 800
+  members: 100000
+  accesses: 300000
+  read-logs: 2000000
